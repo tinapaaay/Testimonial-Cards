@@ -2,6 +2,8 @@
 
 A responsive testimonial cards component built with HTML and CSS.
 
+**Live site:** [https://tinapaaay.github.io/Testimonial-Cards/](https://tinapaaay.github.io/Testimonial-Cards/)
+
 This project displays different testimonial-card layouts, including dark cards, bordered cards, image cards, and a large featured testimonial. It is based on the [Testimonial Cards project from roadmap.sh](https://roadmap.sh/projects/testimonial-cards).
 
 ## Features
